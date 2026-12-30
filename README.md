@@ -53,5 +53,5 @@ Datasets download automatically on first run (internet needed).
 <details>
 <summary>Dataset credits</summary>
 
-Diabetes: <a href="https://github.com/shsarv/Machine-Learning-Projects">shsarv</a>. Student, spam and movie data: <a href="https://github.com/KalyanMurapaka45">KalyanMurapaka45</a>.
+
 </details>
